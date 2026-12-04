@@ -3,11 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tend — Envelope budgeting that keeps every dollar in its place</title>
-  <meta name="description" content="Tend is a real-time envelope budgeting app. Give every dollar a job, allocate your pay automatically, and see shortfalls before they hit. Optional bank sync via accredited open banking." />
-  <meta property="og:title" content="Tend — Tend to your money" />
-  <meta property="og:description" content="Real-time envelope budgeting. Every dollar has a job." />
+  <title>Tend — Envelope budgeting app for Australians | iPhone &amp; Android</title>
+  <meta name="description" content="Tend is an Australian envelope budgeting app for iPhone and Android. Give every dollar a job, split your pay automatically on payday, and connect your bank through Open Banking (CDR). Free to use." />
+  <meta property="og:title" content="Tend — Envelope budgeting for Australians" />
+  <meta property="og:description" content="Give every dollar a job. Split your pay into envelopes automatically on payday. Free on iPhone and Android." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zaiakhoshaba.github.io/tend-website/" />
+  <!-- Shows a "View in App Store" banner at the top of the page in Safari on iPhone -->
+  <meta name="apple-itunes-app" content="app-id=6768997089" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -165,6 +168,19 @@
     .foot-col h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.6px; color: #64748b; margin-bottom: 14px; font-weight: 700; }
     .foot-col a { display: block; color: #cbd5e1; font-size: 15px; margin-bottom: 10px; }
     .foot-col a:hover { color: #fff; }
+    /* ── Store buttons ── */
+    .stores { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .store-btn {
+      display: inline-flex; flex-direction: column; align-items: flex-start; justify-content: center;
+      min-width: 190px; padding: 10px 22px; border-radius: 12px;
+      background: var(--ink); color: #fff; line-height: 1.2; transition: transform 0.12s, background 0.15s;
+    }
+    .store-btn:hover { background: #262a33; text-decoration: none; transform: translateY(-1px); }
+    .store-btn small { font-size: 12px; color: #cbd5e1; font-weight: 500; }
+    .store-btn strong { font-size: 19px; font-weight: 700; }
+    .download { text-align: center; }
+    .download .stores { margin-top: 28px; }
+
     .foot-bottom { padding-top: 28px; font-size: 13.5px; color: #64748b; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
   </style>
 </head>
@@ -178,7 +194,7 @@
         <a href="#how">How it works</a>
         <a href="#security">Security</a>
         <a href="#pricing">Pricing</a>
-        <a href="#pricing" class="btn">Get Tend</a>
+        <a href="#download" class="btn">Get Tend</a>
       </div>
     </div>
   </nav>
@@ -189,11 +205,15 @@
       <span class="eyebrow">Real-time envelope budgeting</span>
       <h1>Give every dollar a job.</h1>
       <p class="sub">Tend divides your money into labelled envelopes so you always know exactly where it is — not where it went. Tend to your money.</p>
-      <div class="hero-cta">
-        <a href="#pricing" class="btn">Get started free</a>
-        <a href="#how" class="btn btn-ghost">See how it works</a>
+      <div class="hero-cta stores">
+        <a class="store-btn" href="https://apps.apple.com/au/app/id6768997089" rel="noopener">
+          <small>Download for iPhone on the</small><strong>App Store</strong>
+        </a>
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=app.tend.budget" rel="noopener">
+          <small>Get it for Android on</small><strong>Google Play</strong>
+        </a>
       </div>
-      <p class="hero-note">Free to use · Optional bank sync · Your data stays yours</p>
+      <p class="hero-note">Free to use · Bank sync with Premium · Made in Australia · <a href="#how">See how it works</a></p>
     </div>
   </header>
 
@@ -407,6 +427,24 @@
     </div>
   </section>
 
+  <!-- ── Download ── -->
+  <section id="download" class="section-alt download">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:0">
+        <h2>Get Tend</h2>
+        <p>Free on iPhone and Android. Set up your envelopes in a few minutes.</p>
+      </div>
+      <div class="stores">
+        <a class="store-btn" href="https://apps.apple.com/au/app/id6768997089" rel="noopener">
+          <small>Download for iPhone on the</small><strong>App Store</strong>
+        </a>
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=app.tend.budget" rel="noopener">
+          <small>Get it for Android on</small><strong>Google Play</strong>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ── Footer ── -->
   <footer>
     <div class="wrap">
@@ -421,6 +459,11 @@
             <a href="#how">How it works</a>
             <a href="#security">Security</a>
             <a href="#pricing">Pricing</a>
+          </div>
+          <div class="foot-col">
+            <h4>Download</h4>
+            <a href="https://apps.apple.com/au/app/id6768997089" rel="noopener">App Store (iPhone)</a>
+            <a href="https://play.google.com/store/apps/details?id=app.tend.budget" rel="noopener">Google Play (Android)</a>
           </div>
           <div class="foot-col">
             <h4>Legal</h4>
